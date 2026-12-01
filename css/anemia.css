@@ -1,4 +1,30 @@
 /* Detail page: Modul 01 */
+.anemia-hero-visual {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.anemia-hero-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: 550px;
+  object-fit: contain;
+}
+
+/* Gambar Lesson 1 */
+.lesson-image {
+  display: block;
+  width: 100%;
+  max-width: 680px;
+  height: auto;
+  margin: 24px auto;
+  border-radius: 16px;
+  object-fit: contain;
+}
+
 .anemia-hero {
   background:
     radial-gradient(circle at 80% 35%, #f6dce4 0, transparent 34%),
