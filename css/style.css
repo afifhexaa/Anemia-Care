@@ -2531,3 +2531,528 @@ input {
     object-fit: contain;
   }
 }
+
+/* =========================================
+   NUTRITION CALCULATOR
+========================================= */
+
+.nutrition-calculator-section {
+  background: #f7faf7;
+}
+
+.nutrition-calculator {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 22px;
+  max-width: 1000px;
+  margin: 35px auto 0;
+}
+
+.nutrition-form,
+.nutrition-result {
+  padding: 28px;
+  background: #ffffff;
+  border: 1px solid #e6eee7;
+  border-radius: 20px;
+}
+
+.nutrition-form-heading {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin-bottom: 28px;
+}
+
+.nutrition-form-icon,
+.nutrition-empty-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  background: #eaf6ed;
+  color: #21865c;
+  border-radius: 14px;
+}
+
+.nutrition-form-icon svg {
+  width: 23px;
+}
+
+.nutrition-form-heading h3 {
+  margin: 0 0 5px;
+  color: #293d30;
+  font-size: 17px;
+}
+
+.nutrition-form-heading p {
+  margin: 0;
+  color: #879188;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.nutrition-field {
+  margin-bottom: 19px;
+}
+
+.nutrition-field label {
+  display: block;
+  margin-bottom: 8px;
+  color: #405348;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.nutrition-input-wrap {
+  position: relative;
+}
+
+.nutrition-input-wrap input,
+.nutrition-field select {
+  box-sizing: border-box;
+  width: 100%;
+  height: 47px;
+  padding: 0 14px;
+  background: #fbfcfb;
+  border: 1px solid #dfe8e0;
+  border-radius: 10px;
+  outline: none;
+  color: #344b3b;
+  font: inherit;
+  font-size: 13px;
+}
+
+.nutrition-input-wrap input {
+  padding-right: 65px;
+}
+
+.nutrition-input-wrap span {
+  position: absolute;
+  top: 50%;
+  right: 14px;
+  transform: translateY(-50%);
+  color: #879188;
+  font-size: 11px;
+  pointer-events: none;
+}
+
+.nutrition-input-wrap input:focus,
+.nutrition-field select:focus {
+  border-color: #21865c;
+  box-shadow: 0 0 0 3px rgba(33, 134, 92, 0.1);
+}
+
+#nutritionCalculate {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  width: 100%;
+  min-height: 47px;
+  padding: 12px;
+  background: #21865c;
+  border: none;
+  border-radius: 11px;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+#nutritionCalculate:hover {
+  background: #176b48;
+  transform: translateY(-2px);
+}
+
+#nutritionCalculate svg {
+  width: 17px;
+}
+
+.nutrition-form-note {
+  margin: 13px 0 0;
+  color: #89948b;
+  font-size: 10px;
+  line-height: 1.7;
+}
+
+/* RESULT SUMMARY */
+
+.nutrition-result {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 300px;
+  background: #f0f7f1;
+  border-color: #e0eee2;
+}
+
+.nutrition-empty {
+  max-width: 290px;
+  text-align: center;
+}
+
+.nutrition-empty-icon {
+  width: 65px;
+  height: 65px;
+  margin: 0 auto 15px;
+  background: #ffffff;
+  border-radius: 19px;
+}
+
+.nutrition-empty-icon svg {
+  width: 29px;
+}
+
+.nutrition-empty h3 {
+  margin: 0 0 8px;
+  color: #385342;
+  font-size: 16px;
+}
+
+.nutrition-empty p {
+  margin: 0;
+  color: #819087;
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+.nutrition-summary {
+  width: 100%;
+  text-align: center;
+}
+
+.nutrition-summary-label {
+  color: #21865c;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.nutrition-summary h3 {
+  margin: 9px 0 5px;
+  color: #294b35;
+  font-size: 21px;
+}
+
+.nutrition-summary p {
+  margin: 0;
+  color: #718078;
+  font-size: 11px;
+}
+
+.nutrition-summary-highlight {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 9px;
+  margin-top: 20px;
+}
+
+.nutrition-summary-item {
+  padding: 12px 8px;
+  background: #ffffff;
+  border-radius: 12px;
+}
+
+.nutrition-summary-item span {
+  display: block;
+  color: #819087;
+  font-size: 10px;
+}
+
+.nutrition-summary-item strong {
+  display: block;
+  margin-top: 5px;
+  color: #21865c;
+  font-size: 20px;
+}
+
+.nutrition-summary-item small {
+  font-size: 10px;
+}
+
+/* DETAIL */
+
+.nutrition-result-detail {
+  max-width: 1000px;
+  margin: 35px auto 0;
+}
+
+.nutrition-detail-heading {
+  margin-bottom: 20px;
+}
+
+.nutrition-detail-heading h3 {
+  margin: 8px 0 6px;
+  color: #293d30;
+  font-size: 21px;
+}
+
+.nutrition-detail-heading p {
+  margin: 0;
+  color: #7d8980;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+/* CATEGORY TABS */
+
+.nutrition-category-tabs {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.nutrition-tab {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 48px;
+  padding: 10px;
+  background: #ffffff;
+  border: 1px solid #e5ebe5;
+  border-radius: 11px;
+  color: #718078;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.nutrition-tab svg {
+  width: 17px;
+}
+
+.nutrition-tab.active {
+  background: #eaf6ed;
+  border-color: #a9d2b4;
+  color: #21865c;
+}
+
+/* NUTRIENT ITEMS */
+
+.nutrition-items {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 13px;
+}
+
+.nutrient-card {
+  padding: 17px;
+  background: #ffffff;
+  border: 1px solid #e8eee8;
+  border-radius: 14px;
+  transition: 0.2s ease;
+}
+
+.nutrient-card:hover {
+  border-color: #b6d9bf;
+  transform: translateY(-2px);
+}
+
+.nutrient-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.nutrient-card h4 {
+  margin: 0;
+  color: #405348;
+  font-size: 12px;
+}
+
+.nutrient-card-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 29px;
+  height: 29px;
+  background: #eef6ef;
+  border-radius: 9px;
+  color: #21865c;
+}
+
+.nutrient-card-icon svg {
+  width: 15px;
+}
+
+.nutrient-card-value {
+  margin-top: 13px;
+  color: #21865c;
+  font-size: 23px;
+  font-weight: 800;
+}
+
+.nutrient-card-value small {
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.nutrient-card-description {
+  margin: 5px 0 0;
+  color: #89948b;
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+/* EXPLANATION */
+
+.nutrition-explanation {
+  margin-top: 17px;
+  padding: 16px 18px;
+  background: #f0f7f1;
+  border-radius: 13px;
+  color: #64796a;
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+/* EDUCATION NOTE */
+
+.nutrition-education-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  max-width: 1000px;
+  margin: 25px auto 0;
+  padding: 19px;
+  background: #fff7e9;
+  border: 1px solid #f4e9d2;
+  border-radius: 14px;
+}
+
+.nutrition-education-note > i {
+  flex-shrink: 0;
+  width: 20px;
+  color: #c18b30;
+}
+
+.nutrition-education-note strong {
+  color: #735624;
+  font-size: 12px;
+}
+
+.nutrition-education-note p {
+  margin: 6px 0 0;
+  color: #897858;
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+/* REFERENCES */
+
+.nutrition-reference {
+  max-width: 1000px;
+  margin: 20px auto 0;
+  padding: 18px;
+  background: #ffffff;
+  border: 1px solid #e7eee8;
+  border-radius: 14px;
+}
+
+.nutrition-reference strong {
+  color: #405449;
+  font-size: 12px;
+}
+
+.nutrition-reference p {
+  margin: 8px 0;
+  color: #7d8980;
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+.nutrition-reference a {
+  color: #21865c;
+  font-size: 11px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.nutrition-reference a:hover {
+  text-decoration: underline;
+}
+
+.nutrition-calculator-section .disclaimer {
+  max-width: 1000px;
+  margin: 17px auto 0;
+  color: #849087;
+  font-size: 10px;
+  line-height: 1.8;
+}
+
+/* ERROR */
+
+.nutrition-error {
+  color: #b74343;
+  font-size: 12px;
+  text-align: center;
+  line-height: 1.7;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 850px) {
+  .nutrition-calculator {
+    grid-template-columns: 1fr;
+  }
+
+  .nutrition-items {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 550px) {
+  .nutrition-form,
+  .nutrition-result {
+    padding: 20px;
+  }
+
+  .nutrition-result {
+    min-height: 270px;
+  }
+
+  .nutrition-category-tabs {
+    gap: 6px;
+  }
+
+  .nutrition-tab {
+    flex-direction: column;
+    gap: 5px;
+    padding: 9px 4px;
+    font-size: 10px;
+  }
+
+  .nutrition-items {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 9px;
+  }
+
+  .nutrient-card {
+    padding: 13px;
+  }
+
+  .nutrient-card h4 {
+    font-size: 11px;
+  }
+
+  .nutrient-card-value {
+    font-size: 20px;
+  }
+
+  .nutrition-detail-heading h3 {
+    font-size: 18px;
+  }
+
+  .nutrition-education-note {
+    padding: 15px;
+  }
+}
