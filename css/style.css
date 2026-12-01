@@ -158,6 +158,7 @@ input {
   overflow: hidden;
 }
 
+/* HERO */
 .hero-art {
   display: flex;
   justify-content: center;
@@ -172,6 +173,1015 @@ input {
   max-width: 520px;
   height: auto;
   object-fit: contain;
+}
+
+/* INFOGRAFIS */
+/* INTRO SECTION */
+.intro-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 55px;
+}
+
+/* INFOGRAFIS */
+.intro-infographic {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.intro-infographic img {
+  display: block;
+  width: 100%;
+  max-width: 550px;
+  height: auto;
+  object-fit: contain;
+  border-radius: 18px;
+}
+
+/* TEKS */
+.intro-text {
+  width: 100%;
+}
+
+.intro-text .eyebrow {
+  margin-bottom: 15px;
+}
+
+.intro-text h2 {
+  margin-bottom: 25px;
+}
+
+.intro-text p {
+  line-height: 1.8;
+  margin-bottom: 18px;
+}
+
+/* STAT CARDS */
+.stat-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-top: 65px;
+}
+
+/* RESPONSIVE TABLET */
+@media (max-width: 900px) {
+  .intro-content {
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+  }
+
+  .stat-cards {
+    gap: 16px;
+  }
+}
+
+/* RESPONSIVE MOBILE */
+@media (max-width: 650px) {
+  .intro-content {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .intro-infographic img {
+    max-width: 100%;
+  }
+
+  .intro-text {
+    text-align: left;
+  }
+
+  .stat-cards {
+    grid-template-columns: 1fr;
+    gap: 18px;
+    margin-top: 40px;
+  }
+}
+
+/* =========================================
+   LEARNING SECTION
+========================================= */
+
+.learn-section {
+  position: relative;
+  overflow: hidden;
+}
+
+.learn-section .section-heading {
+  margin-bottom: 42px;
+  align-items: end;
+}
+
+.learn-section .section-heading > p {
+  max-width: 360px;
+  line-height: 1.8;
+}
+
+/* GRID */
+.module-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+/* =========================================
+   MODULE CARD
+========================================= */
+
+.module-card {
+  --module-color: #16865c;
+  --module-bg: #e9f7ef;
+
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 22px;
+  overflow: hidden;
+
+  background: #ffffff;
+  border: 1px solid #e9eee9;
+  border-radius: 22px;
+
+  text-decoration: none;
+  color: inherit;
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.module-card:hover {
+  transform: translateY(-7px);
+  border-color: var(--module-color);
+  box-shadow: 0 16px 35px rgba(30, 70, 50, 0.1);
+}
+
+.module-card:focus-visible {
+  outline: 3px solid var(--module-color);
+  outline-offset: 4px;
+}
+
+/* CARD TOP */
+.module-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.module-number {
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  color: #66756b;
+}
+
+.module-category {
+  padding: 6px 10px;
+  border-radius: 30px;
+  background: var(--module-bg);
+  color: var(--module-color);
+
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 0.7px;
+}
+
+/* =========================================
+   VISUAL ICON AREA
+========================================= */
+
+.module-visual {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  min-height: 155px;
+  margin-bottom: 23px;
+  overflow: hidden;
+
+  background: var(--module-bg);
+  border-radius: 17px;
+}
+
+.module-emoji {
+  position: relative;
+  z-index: 2;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  width: 92px;
+  height: 92px;
+
+  background: rgba(255, 255, 255, 0.85);
+  border-radius: 50%;
+
+  font-size: 48px;
+
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
+
+  transition: transform 0.35s ease;
+}
+
+.module-card:hover .module-emoji {
+  transform: scale(1.12) rotate(-7deg);
+}
+
+/* DECORATION */
+.visual-decoration {
+  position: absolute;
+  color: var(--module-color);
+  opacity: 0.35;
+}
+
+.decoration-one {
+  top: 20px;
+  left: 25%;
+  font-size: 22px;
+}
+
+.decoration-two {
+  right: 22%;
+  bottom: 22px;
+  font-size: 17px;
+}
+
+/* =========================================
+   INDIVIDUAL COLOR THEMES
+========================================= */
+
+.module-anemia {
+  --module-color: #d84b58;
+  --module-bg: #fff0f0;
+}
+
+.module-iron {
+  --module-color: #23976a;
+  --module-bg: #eaf8ef;
+}
+
+.module-prevention {
+  --module-color: #d28b27;
+  --module-bg: #fff5df;
+}
+
+.module-ttd {
+  --module-color: #8b63c7;
+  --module-bg: #f3edff;
+}
+
+.module-myth {
+  --module-color: #3287c9;
+  --module-bg: #eaf5ff;
+}
+
+.module-quiz {
+  --module-color: #d45d9b;
+  --module-bg: #fff0f7;
+}
+
+/* =========================================
+   CARD CONTENT
+========================================= */
+
+.module-content {
+  flex: 1;
+}
+
+.module-content h3 {
+  margin: 0 0 11px;
+
+  color: #24352b;
+  font-size: 20px;
+  font-weight: 800;
+  line-height: 1.35;
+}
+
+.module-content p {
+  margin: 0;
+
+  color: #718076;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* =========================================
+   CARD FOOTER
+========================================= */
+
+.module-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  margin-top: 24px;
+  padding-top: 17px;
+
+  border-top: 1px solid #edf0ed;
+
+  color: var(--module-color);
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.module-arrow {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  width: 32px;
+  height: 32px;
+
+  background: var(--module-bg);
+  border-radius: 50%;
+
+  font-size: 18px;
+
+  transition:
+    transform 0.3s ease,
+    background 0.3s ease;
+}
+
+.module-card:hover .module-arrow {
+  transform: translate(3px, -3px);
+}
+
+/* =========================================
+   QUIZ FEATURED CARD
+========================================= */
+
+.featured-module {
+  background: linear-gradient(145deg, #fff, #fff5fa);
+  border-color: #f5d8e7;
+}
+
+.featured-module:hover {
+  border-color: #d45d9b;
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 900px) {
+  .module-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+  }
+
+  .module-card {
+    padding: 18px;
+  }
+}
+
+@media (max-width: 600px) {
+  .learn-section .section-heading {
+    align-items: start;
+    gap: 15px;
+  }
+
+  .module-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .module-card {
+    padding: 18px;
+    border-radius: 18px;
+  }
+
+  .module-visual {
+    min-height: 135px;
+  }
+
+  .module-emoji {
+    width: 82px;
+    height: 82px;
+    font-size: 42px;
+  }
+
+  .module-content h3 {
+    font-size: 19px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .module-card,
+  .module-emoji,
+  .module-arrow {
+    transition: none;
+  }
+}
+
+/* FOOD DISPLAY */
+
+/* =========================================
+   EXPLORER INTRO
+========================================= */
+
+.explorer-intro {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 24px;
+  margin-bottom: 28px;
+  border-radius: 20px;
+  background: #eef8f1;
+}
+
+.explorer-intro-icon {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 58px;
+  height: 58px;
+  background: white;
+  color: #21865c;
+  border-radius: 16px;
+}
+
+.explorer-intro-icon svg {
+  width: 30px;
+  height: 30px;
+}
+
+.explorer-intro h3 {
+  margin: 0 0 6px;
+  color: #244b35;
+  font-size: 17px;
+}
+
+.explorer-intro p {
+  margin: 0;
+  color: #65776b;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* =========================================
+   EXPLORER LAYOUT
+========================================= */
+
+.explorer-layout {
+  display: grid;
+  grid-template-columns: 265px minmax(0, 1fr);
+  gap: 30px;
+  align-items: start;
+}
+
+/* =========================================
+   SIDEBAR
+========================================= */
+
+.food-sidebar {
+  padding: 20px;
+  background: #f8faf8;
+  border: 1px solid #e9eee9;
+  border-radius: 20px;
+}
+
+.food-sidebar-heading {
+  margin-bottom: 20px;
+}
+
+.food-sidebar-heading p {
+  margin: 7px 0 0;
+  font-size: 13px;
+  color: #718076;
+}
+
+.food-tabs {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.food-tab {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 13px;
+  text-align: left;
+
+  background: white;
+  border: 1px solid #e9eee9;
+  border-radius: 13px;
+
+  color: #526157;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.food-tab > svg:first-child {
+  flex-shrink: 0;
+  width: 23px;
+  height: 23px;
+}
+
+.food-tab span {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.food-tab b {
+  font-size: 13px;
+  color: #314439;
+}
+
+.food-tab small {
+  font-size: 10px;
+  color: #8a978e;
+}
+
+.food-tab .tab-arrow {
+  width: 16px;
+  height: 16px;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+.food-tab:hover,
+.food-tab.active {
+  background: #eaf6ed;
+  border-color: #8dc7a0;
+  color: #21865c;
+}
+
+.food-tab.active b {
+  color: #21865c;
+}
+
+.food-tab.active .tab-arrow {
+  opacity: 1;
+}
+
+.food-tab:focus-visible {
+  outline: 3px solid #21865c;
+  outline-offset: 3px;
+}
+
+/* SIDEBAR TIP */
+
+.food-tip {
+  display: flex;
+  gap: 10px;
+  padding: 15px;
+  margin-top: 25px;
+  background: #fff8e9;
+  border-radius: 13px;
+}
+
+.food-tip > svg {
+  flex-shrink: 0;
+  width: 19px;
+  color: #c58a25;
+}
+
+.food-tip b {
+  font-size: 12px;
+  color: #8b651e;
+}
+
+.food-tip p {
+  margin: 5px 0 0;
+  font-size: 11px;
+  line-height: 1.7;
+  color: #806f4f;
+}
+
+/* =========================================
+   DISPLAY HEADING
+========================================= */
+
+.food-display-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 22px;
+}
+
+.food-display-label {
+  display: inline-block;
+  margin-bottom: 8px;
+  color: #21865c;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.food-display-heading h3 {
+  margin: 0 0 7px;
+  color: #263b2e;
+  font-size: 23px;
+}
+
+.food-display-heading p {
+  margin: 0;
+  color: #7c897f;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.food-count {
+  flex-shrink: 0;
+  padding: 8px 12px;
+  background: #f0f5f0;
+  border-radius: 30px;
+  color: #607468;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+/* =========================================
+   FOOD GRID
+========================================= */
+
+.food-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.food-card {
+  --food-color: #21865c;
+  --food-bg: #eaf6ed;
+
+  min-width: 0;
+  overflow: hidden;
+  background: white;
+  border: 1px solid #e9eee9;
+  border-radius: 17px;
+
+  animation: foodAppear 0.35s ease both;
+  animation-delay: calc(var(--card-index) * 45ms);
+
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    border-color 0.25s ease;
+}
+
+.food-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--food-color);
+  box-shadow: 0 12px 25px rgba(30, 70, 50, 0.08);
+}
+
+.food-card.animal {
+  --food-color: #d84b58;
+  --food-bg: #fff0f0;
+}
+
+.food-card.plant {
+  --food-color: #23976a;
+  --food-bg: #eaf8ef;
+}
+
+.food-card.vitc {
+  --food-color: #d28b27;
+  --food-bg: #fff5df;
+}
+
+/* FOOD VISUAL */
+
+.food-card-visual {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 170px;
+  overflow: hidden;
+  background: var(--food-bg);
+}
+
+/* FOOD IMAGE */
+
+.food-card-visual img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  padding: 12px;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.food-card:hover .food-card-visual img {
+  transform: scale(1.06);
+}
+
+.food-card-icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 65px;
+  height: 65px;
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 20px;
+  color: var(--food-color);
+}
+
+.food-card-icon svg {
+  width: 33px;
+  height: 33px;
+  stroke-width: 1.7;
+}
+
+.food-card-number {
+  position: absolute;
+  right: 13px;
+  top: 12px;
+  font-size: 10px;
+  font-weight: 800;
+  color: var(--food-color);
+  opacity: 0.65;
+}
+
+/* FOOD CONTENT */
+
+.food-card-content {
+  padding: 15px;
+}
+
+.food-card-content h4 {
+  margin: 0 0 7px;
+  font-size: 15px;
+  color: #293d30;
+}
+
+.food-description {
+  min-height: 35px;
+  margin: 0;
+  color: #839087;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+/* NUTRIENT */
+
+.food-nutrient {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 8px;
+  padding: 13px 0;
+  margin-top: 12px;
+  border-top: 1px solid #edf0ed;
+  border-bottom: 1px solid #edf0ed;
+}
+
+.food-nutrient > div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.food-nutrient span {
+  color: #839087;
+  font-size: 10px;
+}
+
+.food-nutrient strong {
+  color: var(--food-color);
+  font-size: 24px;
+  line-height: 1.2;
+}
+
+.food-nutrient strong small {
+  font-size: 12px;
+}
+
+.food-nutrient .nutrient-unit {
+  font-size: 9px;
+  white-space: nowrap;
+}
+
+/* ADDITIONAL NUTRITION */
+
+.food-detail {
+  display: flex;
+  align-items: flex-start;
+  gap: 7px;
+  padding-top: 12px;
+  color: #6f8075;
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+.food-detail svg {
+  flex-shrink: 0;
+  width: 14px;
+  height: 14px;
+  margin-top: 1px;
+  color: var(--food-color);
+}
+
+/* =========================================
+   DISCLAIMER
+========================================= */
+
+.nutrition-note {
+  display: flex;
+  gap: 12px;
+  padding: 17px;
+  margin-top: 28px;
+  background: #f6f8f6;
+  border-radius: 14px;
+}
+
+.nutrition-note svg {
+  flex-shrink: 0;
+  width: 19px;
+  color: #718b79;
+}
+
+.nutrition-note p {
+  margin: 0;
+  color: #758178;
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+/* =========================================
+   ANIMATION
+========================================= */
+
+@keyframes foodAppear {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 900px) {
+  /* Kategori tetap di atas */
+  .explorer-layout {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .food-sidebar {
+    width: 100%;
+  }
+
+  .food-tabs {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .food-tab {
+    min-width: 0;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+  }
+
+  /* Makanan di bawah kategori */
+  .food-display-wrapper {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .food-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+  }
+
+  .food-card-visual {
+    height: 150px;
+  }
+}
+
+@media (max-width: 650px) {
+  .explorer-intro {
+    padding: 17px;
+    align-items: flex-start;
+  }
+
+  .explorer-layout {
+    gap: 20px;
+  }
+
+  .food-sidebar {
+    padding: 15px;
+  }
+
+  .food-sidebar-heading {
+    margin-bottom: 12px;
+  }
+
+  /* Kategori horizontal */
+  .food-tabs {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .food-tab {
+    min-height: 90px;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    gap: 7px;
+    padding: 10px 5px;
+  }
+
+  .food-tab span {
+    flex: initial;
+  }
+
+  .food-tab b {
+    font-size: 10px;
+  }
+
+  .food-tab small,
+  .food-tab .tab-arrow {
+    display: none;
+  }
+
+  .food-tab > svg:first-child {
+    width: 24px;
+    height: 24px;
+  }
+
+  .food-tip {
+    margin-top: 15px;
+  }
+
+  /* Heading daftar makanan */
+  .food-display-heading {
+    align-items: flex-start;
+  }
+
+  .food-display-heading h3 {
+    font-size: 19px;
+  }
+
+  .food-count {
+    font-size: 9px;
+  }
+
+  /* Dua kartu per baris */
+  .food-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 11px;
+  }
+
+  .food-card-content {
+    padding: 11px;
+  }
+
+  .food-card-content h4 {
+    font-size: 13px;
+  }
+
+  .food-card-visual {
+    height: 115px;
+  }
+
+  .food-card-visual img {
+    padding: 8px;
+  }
+
+  .food-card-icon {
+    width: 55px;
+    height: 55px;
+  }
+
+  .food-card-icon svg {
+    width: 28px;
+    height: 28px;
+  }
+
+  .food-nutrient strong {
+    font-size: 21px;
+  }
+
+  .nutrition-note {
+    margin-top: 20px;
+  }
 }
 
 .hero-grid {
@@ -813,9 +1823,10 @@ input {
   background: #fff8fa;
 }
 .explorer-layout {
-  display: grid;
-  grid-template-columns: 180px 1fr;
-  gap: 20px;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  gap: 28px;
 }
 .food-tabs {
   display: flex;
@@ -1378,9 +2389,8 @@ input {
     padding: 10px 5px;
   }
   .food-display {
-    grid-template-columns: repeat(2, 1fr);
-    padding: 14px;
-    gap: 8px;
+    display: block;
+    width: 100%;
   }
   .sim-card {
     grid-template-columns: 1fr;
@@ -1448,5 +2458,76 @@ input {
   *:after {
     transition: none !important;
     animation: none !important;
+  }
+}
+
+/* =========================================
+   FIX FOOD EXPLORER DESKTOP
+========================================= */
+
+@media (min-width: 901px) {
+  /* Layout utama vertikal */
+  .explorer-layout {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 28px;
+  }
+
+  /* Kategori pangan memenuhi lebar container */
+  .food-sidebar {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  /* Tiga kategori berjajar horizontal */
+  .food-tabs {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+  }
+
+  .food-tab {
+    min-width: 0;
+    flex-direction: row;
+    align-items: center;
+  }
+
+  /* Area daftar makanan */
+  .food-display-wrapper {
+    display: block;
+    width: 100%;
+    min-width: 0;
+  }
+
+  /* Menghilangkan pengaruh grid dari CSS lama */
+  .food-display {
+    display: block;
+    width: 100%;
+    max-width: none;
+    box-sizing: border-box;
+  }
+
+  /* Kartu makanan memenuhi area */
+  .food-grid {
+    display: grid;
+    width: 100%;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  .food-card {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .food-card-visual {
+    height: 180px;
+  }
+
+  .food-card-visual img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
   }
 }
